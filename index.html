@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Coffee Co. - Premium Specialty Coffee</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-mug-hot"></i>
+                <span>Art Coffee Co.</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#subscription">Subscribe</a></li>
+                <li><a href="#contact" class="btn-primary">Order Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Experience the</span>
+                <span class="title-line highlight">Art of Coffee</span>
+            </h1>
+            <p class="hero-subtitle">Small-batch roasted specialty coffee delivered fresh to your doorstep</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn-primary">Shop Coffee</a>
+                <a href="#subscription" class="btn-secondary">Subscribe & Save</a>
+            </div>
+            <div class="hero-features">
+                <div class="feature">
+                    <i class="fas fa-shipping-fast"></i>
+                    <span>Free Shipping</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-seedling"></i>
+                    <span>Organic Beans</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-recycle"></i>
+                    <span>Sustainable</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>Our Craft, Your Coffee</h2>
+                    <p>For over a decade, we've been sourcing the finest organic coffee beans from sustainable farms around the world. Each batch is carefully roasted to perfection in our Portland facility.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-number" data-count="12">0</div>
+                            <div class="stat-label">Years Roasting</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="50">0</div>
+                            <div class="stat-label">Coffee Varieties</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="1000">0</div>
+                            <div class="stat-label">Happy Customers</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Coffee roasting process" class="image-main">
+                        <div class="image-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Featured Roasts</h2>
+            <p class="section-subtitle">Discover our most popular single-origin coffees</p>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Ethiopian Yirgacheffe">
+                        <div class="product-badge">Best Seller</div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Ethiopian Yirgacheffe</h3>
+                        <p class="product-description">Bright and floral with notes of bergamot and blueberry</p>
+                        <div class="product-details">
+                            <span class="roast-level">Light Roast</span>
+                            <span class="origin">Ethiopia</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$18.99</span>
+                            <span class="weight">/ 12oz</span>
+                        </div>
+                        <button class="btn-add-to-cart" data-product="Ethiopian Yirgacheffe">
+                            <i class="fas fa-shopping-bag"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1587080413959-06b859fb6d92?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Colombian Supremo">
+                        <div class="product-badge new">New</div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Colombian Supremo</h3>
+                        <p class="product-description">Rich and balanced with caramel sweetness and nutty finish</p>
+                        <div class="product-details">
+                            <span class="roast-level">Medium Roast</span>
+                            <span class="origin">Colombia</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$16.99</span>
+                            <span class="weight">/ 12oz</span>
+                        </div>
+                        <button class="btn-add-to-cart" data-product="Colombian Supremo">
+                            <i class="fas fa-shopping-bag"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Sumatra Mandheling">
+                    </div>
+                    <div class="product-content">
+                        <h3>Sumatra Mandheling</h3>
+                        <p class="product-description">Bold and earthy with dark chocolate and herbal notes</p>
+                        <div class="product-details">
+                            <span class="roast-level">Dark Roast</span>
+                            <span class="origin">Indonesia</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$17.99</span>
+                            <span class="weight">/ 12oz</span>
+                        </div>
+                        <button class="btn-add-to-cart" data-product="Sumatra Mandheling">
+                            <i class="fas fa-shopping-bag"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Section -->
+    <section id="subscription" class="subscription">
+        <div class="container">
+            <div class="subscription-grid">
+                <div class="subscription-content">
+                    <h2>Never Run Out of Great Coffee</h2>
+                    <p>Join our coffee subscription and get your favorite roast delivered automatically. Pause or cancel anytime.</p>
+                    
+                    <div class="subscription-benefits">
+                        <div class="benefit">
+                            <i class="fas fa-percentage"></i>
+                            <div>
+                                <h4>15% Off</h4>
+                                <p>Save on every order</p>
+                            </div>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-shipping-fast"></i>
+                            <div>
+                                <h4>Free Shipping</h4>
+                                <p>Always free delivery</p>
+                            </div>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-sync"></i>
+                            <div>
+                                <h4>Flexible Schedule</h4>
+                                <p>Change or skip anytime</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="subscription-form-container">
+                    <form class="subscription-form" id="subscriptionForm">
+                        <h3>Start Your Subscription</h3>
+                        
+                        <div class="form-group">
+                            <label for="coffee-select">Choose Your Coffee</label>
+                            <select id="coffee-select" name="coffee" required>
+                                <option value="">Select a roast</option>
+                                <option value="ethiopian">Ethiopian Yirgacheffe</option>
+                                <option value="colombian">Colombian Supremo</option>
+                                <option value="sumatra">Sumatra Mandheling</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="frequency">Delivery Frequency</label>
+                            <select id="frequency" name="frequency" required>
+                                <option value="">How often?</option>
+                                <option value="weekly">Every Week</option>
+                                <option value="biweekly">Every 2 Weeks</option>
+                                <option value="monthly">Every Month</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-mug-hot"></i>
+                            Start Subscription
+                        </button>
+                        
+                        <p class="form-note">Cancel or modify your subscription anytime</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Coffee Lovers Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The Ethiopian Yirgacheffe is the best coffee I've ever had at home. The floral notes are incredible!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Sarah M.">
+                        <div>
+                            <h4>Sarah M.</h4>
+                            <span>Subscription Member</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Fresh delivery every two weeks means I never run out. The quality is consistently excellent."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="James R.">
+                        <div>
+                            <h4>James R.</h4>
+                            <span>Coffee Enthusiast</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-mug-hot"></i>
+                        <span>Artisan Coffee Co.</span>
+                    </div>
+                    <p>Specialty coffee roasted with passion, delivered with care.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Shop</a></li>
+                        <li><a href="#subscription">Subscribe</a></li>
+                        <li><a href="#about">Our Story</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Brew Street, Portland, OR</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-BREW</p>
+                    <p><i class="fas fa-envelope"></i> hello@artisancoffee.com</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Get updates on new roasts and special offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Artisan Coffee Co. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Your Cart</h3>
+                <button class="close-cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be added here dynamically -->
+            </div>
+            <div class="cart-total">
+                Total: $<span id="cartTotal">0.00</span>
+            </div>
+            <button class="btn-primary btn-checkout">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
